@@ -19,7 +19,7 @@ dependencies = [
   "django-auditlog==3.4.1",
   "django-csp==4.0",
   "structlog==26.1.0",
-  "django-structlog==10.1.0",
+  "django-structlog==11.0.0",
 ]
 
 [dependency-groups]
